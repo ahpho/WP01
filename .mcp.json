@@ -1,0 +1,21 @@
+{
+	"mcpServers":
+	{
+		"unrealclaude":
+		{
+			"command": "node",
+			"args": [
+				"D:/Work/UNREAL/WP01/Plugins/UnrealClaude/Resources/mcp-bridge/index.js"
+			],
+			"env":
+			{
+				"UNREAL_MCP_URL": "http://localhost:3000"
+			}
+		},
+		"unreal-mcp":
+		{
+			"type": "http",
+			"url": "http://127.0.0.1:8000/mcp"
+		}
+	}
+}

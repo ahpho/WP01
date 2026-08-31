@@ -73,3 +73,31 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Explicit Unreal generated directories
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+
+# IDE and generated project files
+.vscode/
+.idea/
+*.user
+
+# Local AI/editor integration settings
+.codex/
+.cursor/
+.gemini/
+/.mcp.json
+
+# Node dependencies and generated test output
+**/node_modules/
+**/coverage/
+*.log
+npm-debug.log*
+
+# Local environment files
+.env
+.env.*
+!.env.example
